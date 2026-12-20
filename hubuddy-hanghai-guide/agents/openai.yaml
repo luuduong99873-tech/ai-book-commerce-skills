@@ -1,0 +1,4 @@
+interface:
+  display_name: "HuBuddy 航海版使用助手"
+  short_description: "指导 Windows 和 Mac 学员安装配置 HuBuddy 航海版，跑通首条作品并用剪映导出视频"
+  default_prompt: "请用 $hubuddy-hanghai-guide 按我的电脑系统和当前进度，带我完成 HuBuddy 航海版安装配置与首条作品。"

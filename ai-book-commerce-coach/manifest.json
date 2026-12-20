@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "skl_ai-book-commerce-coach",
+  "type": "skill",
+  "code": "ai-book-commerce-coach",
+  "displayName": "俊虎-视频号AI图书带货答疑助手",
+  "description": "面向视频号AI图书带货新手，解答选品看数、原声图文、AI生图配音剪辑、封面首屏、文案二创、多工具与Skill协作、出镜人验证、满千粉挂车与橱窗、创作分成及成交诊断问题，结合作品和数据给出下一步。随包知识卡可独立使用，不依赖作者本机或私有飞书；平台规则需按现行通知核实，不保证流量或收益。",
+  "publisher": "夏俊虎",
+  "version": "1.4.1",
+  "uploaderUnionUserId": 211258,
+  "isOriginal": true,
+  "visibility": "public",
+  "examplePrompts": [
+    "我刚入门，每天只有一小时，今天先做什么？请给我能执行的任务和完成标准。",
+    "同一账号最近三条都是200播放，没有违规通知。请根据我提供的数据，区分账号、内容和成交问题，告诉我先查什么。",
+    "我的视频两万播放没有出单，附商品曝光、点击和订单数据。请找出最早卡住的环节，并给我下一版优先改的一个变量。"
+  ],
+  "itCanHelpYou": [
+    "解答制作卡点：原声图文、AI生图、配音、字幕和剪辑，给出具体排查步骤。",
+    "指导文案优化：判断目标读者、开头、故事结构与图书购买理由是否衔接。",
+    "分析账号表现：结合通知和数据，区分账号、内容与成交问题，不把低播放直接判为限流。",
+    "辅助选品与找对标：根据用户提供的图书、对标与读者资料判断匹配度，不虚构实时榜单或销量。",
+    "点评作业、安排下一步：指出具体问题、证据及不确定性，给出修改动作和复盘要点。"
+  ],
+  "useCases": [],
+  "changelog": "基于11月航海四群2,243条实战问题与637条图片证据更新至2026-12-08：新增《多工具分工与文案提取排障》和《11月航海高频问题补编》，覆盖Skill/MCP/WorkBuddy分工、元宝/下载器/原声图文提取降级、AI出镜人申诉进阶、满千粉不挂车与保证金/橱窗5步自查、创作分成与原创声明边界、信息来源整改、封面首屏及选品看数细节，并明确四个专项Skill协作分流。",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "65d077afe52d5769f0fc595dcc010dbf4efd8a4eb810ec945f09fd4028c61d9a"
+    },
+    {
+      "path": "INSTALL.md",
+      "sha256": "2878fac3d3e06e8081e9a135c498299e87d9b53ce4751861060d238c547563b5"
+    },
+    {
+      "path": "references/beginner-onboarding.md",
+      "sha256": "545aa622efe675f5fab70fa88775501f26612d26fba4e01c5abf5bb8b0b919f4"
+    },
+    {
+      "path": "references/coaching.md",
+      "sha256": "8c7802c8e66535b6ffb6b998fe70474c3e3403e4ed065783baa2b75603e317ea"
+    },
+    {
+      "path": "references/diagnosis.md",
+      "sha256": "9a93a0dfc4e286343102e9c5dc8a27178454af6f9f83672a1b2efaeba8760609"
+    },
+    {
+      "path": "references/faq-core.md",
+      "sha256": "0969f44002ce311a1357fa155a6d1664db6d51547611766c48c176274bacaa70"
+    },
+    {
+      "path": "references/faq-hanghai-202612.md",
+      "sha256": "e9f110d8c4b3eeb68d4f8b40a792a205ad73492cc693347cd316c5884310230d"
+    },
+    {
+      "path": "references/faq-recent.md",
+      "sha256": "c7ea69d55f9a7ced787ae3caca4da44b46340f97693dfac8adb7ae71899b83ff"
+    },
+    {
+      "path": "references/handbook/00-start.md",
+      "sha256": "c5ae9db0bc23eba572bd1b5e2b5315d8c788f5bd02fdf461da2961cc8d21674e"
+    },
+    {
+      "path": "references/handbook/01-account.md",
+      "sha256": "58d29fa27197142fd5ab00be991745d70e6fb66da9df1b9aadd5f3aa150ca5e3"
+    },
+    {
+      "path": "references/handbook/02-selection.md",
+      "sha256": "806848273e0795265fba899177688a5ddc63ffcd3a0b7268a33529aab7f2db04"
+    },
+    {
+      "path": "references/handbook/03-production.md",
+      "sha256": "c96de83505dfa077bf627ecbb9e271ea0d9f3cf3fe6c3071b16251435e318fbb"
+    },
+    {
+      "path": "references/handbook/04-publish.md",
+      "sha256": "ce6165beabe368b2cdd76adae8b9d350ae197a307c6e4f47d653357444f5723f"
+    },
+    {
+      "path": "references/handbook/05-review.md",
+      "sha256": "6149cd28bb296fb2c839ba14e02e754bea4e940432cb6c548e9079de43340e61"
+    },
+    {
+      "path": "references/handbook/06-analysis.md",
+      "sha256": "48ed4de0225a4e984be557d472136ae3ec071a86d2f6aec4b8e485a4c2f03db8"
+    },
+    {
+      "path": "references/handbook/07-matrix.md",
+      "sha256": "af116633999394a77f3368287b36f20191ecc5a033a7a9b48b4985aacf6583db"
+    },
+    {
+      "path": "references/handbook/08-live.md",
+      "sha256": "61ec3b126e8a41c78cd01b906c1af50ac29edfbce22293b7cc078dc5f2bbdc9a"
+    },
+    {
+      "path": "references/handbook/conflicts-and-verification.md",
+      "sha256": "9c28e10d3069905eed8a89f695e7c6417ea5dafc74e5b618eaa825207ea87c6a"
+    },
+    {
+      "path": "references/handbook/index.md",
+      "sha256": "9b03f01fa31ce3fe2aec9f085c85793176c561845de043baae206fe6fd58c45e"
+    },
+    {
+      "path": "references/handbook/resources.md",
+      "sha256": "b9a899828b715aeecb70107e75fd8c1f832bcc51e76c92d6d17f868578135943"
+    },
+    {
+      "path": "references/handbook/snapshot.json",
+      "sha256": "77534b9aa31e7999f8dffb1ed852cbd2a7e7f6cbf3e1a63552d1e62ed74df08a"
+    },
+    {
+      "path": "references/official-rules-20261016.md",
+      "sha256": "3d69523cfe09429a569db63e711f11f3742bd640f3a8984079d6c6a3434c9142"
+    },
+    {
+      "path": "references/production.md",
+      "sha256": "8f084029ede3c211bf1fdb033273814e005b629867e9313c5edd76e81c436308"
+    },
+    {
+      "path": "references/rules-and-boundaries.md",
+      "sha256": "2cb66a42e034ca82179dca580492d9e6edd7616a9421df83fcf541e618d65f72"
+    },
+    {
+      "path": "references/sources.md",
+      "sha256": "a44e85af678112e440c8fd9c4afcbfb44473edd2f859a4a80894a35efbb08fed"
+    },
+    {
+      "path": "references/tooling-and-workflow-202612.md",
+      "sha256": "3b1790ee60d455603019e9ea65f6cc45936605165d0548e8fbaa10d544133ec3"
+    },
+    {
+      "path": "references/writing.md",
+      "sha256": "a75e240cdc011e9c9e770968bc98594ce4535cfe64deb43f5571bdbf4c4f862d"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "0bd17f2cb8df03de3addb25173f95635c786d07c64b30c0d865816b500701f36"
+    }
+  ]
+}

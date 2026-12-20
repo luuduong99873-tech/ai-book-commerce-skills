@@ -1,0 +1,4 @@
+interface:
+  display_name: "俊虎-短视频文案二创Skill"
+  short_description: "保留详细二创流程，结合视频号规则检查原稿与成稿，适配AI视频带货"
+  default_prompt: "使用 $ai-book-video-script-recreator 先检查我提供的图书带货原稿，拆解并生成一版适合AI视频带货的二创文案，最后复查成稿并指出待核实信息。"

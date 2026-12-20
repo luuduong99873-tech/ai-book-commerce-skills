@@ -1,0 +1,4 @@
+interface:
+  display_name: "俊虎-视频号AI图书带货文案拆解助手"
+  short_description: "拆解流量与带货视频的开头、中段推进、图书关联和结尾，输出可借鉴方法"
+  default_prompt: "使用 $viral-video-analyzer，拆解我提交的文案，说明开头、中段、图书关联和结尾各起什么作用，只拆解不生成改写稿。"

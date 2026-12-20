@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "skl_viral-video-analyzer",
+  "type": "skill",
+  "code": "viral-video-analyzer",
+  "displayName": "俊虎-视频号AI图书带货文案拆解助手",
+  "description": "拆解短视频或文案的开头、故事与信息推进、情绪、封面首帧承接、图书关联和结尾行动，区分纯情绪流量样本与强带货样本，支持提取失败/原声图文降级拆解，并可附带供二创Skill直连的6行结构交接卡。文案、字幕可直接分析；视频音画分析取决于宿主读取能力。不自带转录或后台访问，不保证复现爆款。",
+  "publisher": "夏俊虎",
+  "version": "1.1.0",
+  "uploaderUnionUserId": 211258,
+  "isOriginal": true,
+  "visibility": "public",
+  "examplePrompts": [
+    "这是我有权使用的带书文案。请按开头、中段推进、图书关联、结尾承接拆解，讲清楚可借鉴的结构，不要直接改写。",
+    "这条视频只有内容没有商品，请按流量类分析它为什么能吸引人，不要强加卖货段；没有数据的结论请标明待验证。",
+    "我提供了文案和商品点击数据，请帮我看图书购买理由是否自然，下一版优先测试哪一处？只给具体修改方向，不生成完整二创稿。"
+  ],
+  "itCanHelpYou": [
+    "识别目标人群、观看回报与开头吸引力，解释具体表达的作用，不只贴钩子标签。",
+    "分析故事转折、信息节奏和情绪推进，提炼结构与信息组织，不照搬原句。",
+    "带货类检查图书出现的位置、购买理由、疑虑处理与行动入口；纯流量内容不强加商品。",
+    "结合作品和真实数据给出1—3项改进建议，区分可见事实与推测，不把互动量当成交证明。"
+  ],
+  "useCases": [],
+  "changelog": "基于11月航海四群实战反馈升级：新增可选《给二创Skill的结构交接卡》（只交结构骨架不越界成稿）、带货对标商业样本前置筛选（区分总销量/直播投流与单视频自然成交）、封面与首帧承接观察，以及提取工具失效或原声图文场景的最小降级拆解指引。",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "9f64b2f7932a31add621b05537e41335db5af7c4106c0eab897dab825aa8c8d3"
+    },
+    {
+      "path": "INSTALL.md",
+      "sha256": "2878fac3d3e06e8081e9a135c498299e87d9b53ce4751861060d238c547563b5"
+    },
+    {
+      "path": "references/analysis-guide.md",
+      "sha256": "4f3b2a69e19f85eb47fbbebb3947c055e5e77aef6918ee1cf4d9be8de245f981"
+    },
+    {
+      "path": "references/example-aging.md",
+      "sha256": "4c8d7b895a4c6c67cb631ea45ff761aa31351175e8d2bd331814d79e19a2bf06"
+    },
+    {
+      "path": "references/health-and-facts.md",
+      "sha256": "4c8703e99913b88d174d696758707243098d0ebc6648f70f37b98174ff35085a"
+    },
+    {
+      "path": "scripts/inspect_video.py",
+      "sha256": "be84df8a1851b2e4242c27c90d957083c3af5d4c734a1b946230b4e45b30e9c7"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "572f70d6ac0d6df09b62ca8489a554be03d06bc6980c57aa6d630b5690835f39"
+    }
+  ]
+}
